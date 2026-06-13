@@ -1,0 +1,20 @@
+[
+  {
+    "id": "PROJ-101",
+    "title": "Fix login API",
+    "status": "Done",
+    "assignee": "Ravi"
+  },
+  {
+    "id": "PROJ-102",
+    "title": "Implement payment gateway",
+    "status": "Blocked",
+    "assignee": "Anu"
+  },
+  {
+    "id": "PROJ-103",
+    "title": "Upgrade database",
+    "status": "In Progress",
+    "assignee": "John"
+  }
+]
